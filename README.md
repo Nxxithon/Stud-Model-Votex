@@ -4,6 +4,10 @@
 
 ## เปิดโปรเจกต์
 
+ดาวน์โหลด [ไฟล์ HTML เดียว](https://raw.githubusercontent.com/Nxxithon/Stud-Model-Votex/main/docs/index.html) แล้วเปิดด้วยเบราว์เซอร์ที่รองรับ WebGL ได้โดยตรง หรือเปิด [หน้า GitHub Pages](https://nxxithon.github.io/Stud-Model-Votex/) ไฟล์นี้รวม JavaScript และ CSS ไว้แล้ว
+
+### โหมดพัฒนา
+
 ใช้ Node.js 20.19+ หรือ 22.12+ ขึ้นไป
 
 ```sh
@@ -12,6 +16,8 @@ npm run dev
 ```
 
 เปิด URL ที่ Vite แสดงในเทอร์มินัล ใช้ `npm test` เพื่อตรวจโมเดลและแอนิเมชัน หรือ `npm run build` เพื่อสร้างเว็บสำหรับเผยแพร่
+
+รัน `npm run build:standalone` เพื่อสร้าง `docs/index.html` ใหม่หลังแก้ซอร์ส
 
 ## Prompt และภาพอ้างอิง
 
